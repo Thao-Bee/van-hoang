@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Vân Hoang",
+  "short_name": "Vân Hoang",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#05090d",
+  "theme_color": "#05090d",
+  "icons": [
+    {
+      "src": "vh-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "vh-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
